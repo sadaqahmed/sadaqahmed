@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Sadaq%20Ahmed&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Data%20Analyst%20%7C%20Somali&descAlignY=58&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=24&pause=1000&color=2C5364&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Software+Developer+from+Kenya;Building+Haluul.com;Learning+something+new+every+day" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=24&pause=1000&color=2C5364&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Somali+Software+Developer;Building+Haluul.com;Learning+something+new+every+day" alt="Typing SVG" />
 
 <img src="https://komarev.com/ghpvc/?username=sadaqahmed&color=2c5364&style=flat-square&label=Profile+Views" />
 <img src="https://img.shields.io/github/followers/sadaqahmed?label=Followers&style=flat-square&color=2c5364" />
@@ -77,7 +77,7 @@ I'm still early in my journey, and I treat every project as a chance to get bett
 
 ### 🚀 Featured project
 
-**Haluul.com and Natlo — web apps I designed, built and launched myself.
+**[Haluul.com](https://haluul.com)** and **[Natlo](https://haluul.com/natlo)** — web apps I designed, built and launched myself.
 
 ### 🎯 Goals
 
