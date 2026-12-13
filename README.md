@@ -15,7 +15,7 @@
 
 I'm **Sadaq Ahmed**, a Somali software developer and data analyst. I'm currently pursuing a **Bachelor's degree in Computer Science** at **Guilin University of Electronic Technology**.
 
-I started out teaching myself the fundamentals of programming and data analysis before moving into my degree, and I've kept learning by building real, working software rather than just following tutorials. Along the way I created **[Haluul.com](https://haluul.com)**, a web app I designed and built from the ground up — from the idea, to the code, to actually putting it online for real users.
+I started out teaching myself the fundamentals of programming and data analysis before moving into my degree, and I've kept learning by building real, working software rather than just following tutorials. Along the way I created Haluul.com and Natlo — web apps I designed and built from the ground up, from the idea, to the code, to actually putting them online for real users.
 
 I'm still early in my journey, and I treat every project as a chance to get better: cleaner code, better data handling, and understanding systems more deeply.
 
@@ -29,7 +29,7 @@ I'm still early in my journey, and I treat every project as a chance to get bett
 - Started with the basics of programming logic and web fundamentals, learning by building small things and breaking them
 - Moved into backend development — servers, databases, and how real applications are structured
 - Picked up data analysis alongside development, learning to clean, process and make sense of real data
-- Applied what I learned by building and shipping **[Haluul.com](https://haluul.com)** instead of just studying theory
+- Applied what I learned by building and shipping Haluul.com and Natlo instead of just studying theory
 - Now combining formal computer science education with hands-on project experience
 
 ### 🌱 Currently
@@ -77,13 +77,13 @@ I'm still early in my journey, and I treat every project as a chance to get bett
 
 ### 🚀 Featured project
 
-**[Haluul.com](https://haluul.com)** — a web app I designed, built and launched myself.
+**Haluul.com and Natlo — web apps I designed, built and launched myself.
 
 ### 🎯 Goals
 
 - Finish my Computer Science degree while keeping building real projects
 - Get stronger at data analysis and turning raw data into decisions
-- Keep improving Haluul.com and ship new ideas as I learn more
+- Keep improving Haluul.com and Natlo, and ship new ideas as I learn more
 
 ---
 
