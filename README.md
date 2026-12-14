@@ -13,7 +13,7 @@
 
 ### 👋 About me
 
-I'm **Sadaq Ahmed**, a Kenyan software developer and data analyst. I'm currently pursuing a **Bachelor's degree in Computer Science** at **Guilin University of Electronic Technology**.
+I'm **Sadaq Ahmed**, a  Kenyan software developer and data analyst. I'm currently pursuing a **Bachelor's degree in Computer Science** at **Guilin University of Electronic Technology**.
 
 I started out teaching myself the fundamentals of programming and data analysis before moving into my degree, and I've kept learning by building real, working software rather than just following tutorials. Along the way I created Haluul.com and Natlo — web apps I designed and built from the ground up, from the idea, to the code, to actually putting them online for real users.
 
