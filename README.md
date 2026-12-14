@@ -97,3 +97,5 @@ I'm still early in my journey, and I treat every project as a chance to get bett
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
 </div>
+
+<!-- daily streak 2026-12-14 23:31:04 -->
