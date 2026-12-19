@@ -87,7 +87,7 @@ I'm still early in the journey, and that's fine. Every project is a rep: cleaner
 
 ## 🚀 Featured projects
 
-<a href="#-featured-projects">
+<a href="https://github.com/sadaqahmed?tab=repositories">
   <img src="./assets/banner-projects.svg" alt="travel-h5 and sales-insights-analyzer" width="100%" />
 </a>
 
@@ -124,10 +124,6 @@ Web apps I designed, built and put online myself — [haluul.com](https://haluul
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadaqahmed&layout=compact&theme=tokyonight&hide_border=true&title_color=2ce8c0" width="44%" alt="Top languages" />
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=sadaqahmed&repo=neon-snake&theme=tokyonight&hide_border=true&title_color=2ce8c0&icon_color=2ce8c0" width="50%" alt="Pinned repo" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sadaqahmed&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="92%" alt="Trophies" />
 </p>
 
 ---
