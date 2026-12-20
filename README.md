@@ -37,7 +37,7 @@
 
 ## 👋 About me
 
-I'm **Sadaq Ahmed** — a software developer and data analyst, born in Kenya and raised in Somalia, now studying in China. I'm pursuing a **B.Sc. in Computer Science** at **Guilin University of Electronic Technology**.
+I'm **Sadaq Ahmed** — a **Somali** software developer and data analyst, currently studying in China. I'm pursuing a **B.Sc. in Computer Science** at **Guilin University of Electronic Technology**.
 
 I taught myself programming logic and data analysis before my degree ever started, and I've kept learning the same way: by shipping real software instead of collecting tutorials. Along the way I designed, built and launched **Haluul.com** and **Natlo** — from the first sketch to code to real users.
 
