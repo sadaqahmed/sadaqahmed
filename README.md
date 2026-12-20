@@ -108,7 +108,16 @@ A command-line sales analyser that turns a raw CSV into a business report: reven
 - Charts written to disk on every run
 - Core logic unit-tested with pytest
 
-### 03 — Haluul.com & Natlo `production`
+### 03 — [stockroom](https://github.com/sadaqahmed/stockroom) `Vanilla JS · SVG charts`
+
+An inventory, sales and reporting dashboard that runs entirely in the browser — no server, no sign-up. Ships with 35 products and 90 days of seeded trading data so the analysis is real from the first click.
+
+- ABC / Pareto revenue concentration, days of cover, dead-stock detection
+- Record a sale and stock decrements automatically; void it and stock returns
+- Every table exports to CSV, reports print to PDF
+- **Live:** [sadaqahmed.github.io/stockroom](https://sadaqahmed.github.io/stockroom/)
+
+### 04 — Haluul.com & Natlo `production`
 
 Web apps I designed, built and put online myself — [haluul.com](https://haluul.com) and [haluul.com/natlo](https://haluul.com/natlo).
 
