@@ -98,8 +98,8 @@ A mobile-first travel planner: give it a city, a budget and a number of days, an
 
 - Budget-aware plans with per-slot duration, ticket price and transport hints
 - Streaming chat over Server-Sent Events, rendered token by token
-- Saved trips scoped to an anonymous id — no sign-up needed
-- Graceful fallback city list when the backend is unreachable
+- Installable PWA with dark mode, budget charts, packing checklist and share / PDF export
+- **Live demo:** [sadaqahmed.github.io/travel-h5](https://sadaqahmed.github.io/travel-h5/) — no backend needed, every plan is generated locally
 
 ### 02 — [SADAQ](https://github.com/sadaqahmed/SADAQ) `Python · pandas · matplotlib`
 
