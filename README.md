@@ -65,6 +65,7 @@ I'm still early in the journey, and that's fine. Every project is a rep: cleaner
 - Deepening backend development and data analysis.
 - Exploring how to build more reliable, data-driven systems.
 - Studying Computer Science full-time while still shipping side projects.
+- Shipping in public: a small commit every day beats a big promise every month.
 
 ---
 
